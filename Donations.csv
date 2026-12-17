@@ -1,0 +1,601 @@
+﻿Donation_ID,Donor_ID,Donation_Date,Donation_Amount,Donation_Type,Payment_Channel,Restriction_Program_ID,Transaction_Status
+DN0001,D263,2025-07-06,300,Unrestricted,Online Payment,,Received
+DN0002,D284,2024-12-28,1000,Restricted,Mobile Wallet,P007,Received
+DN0003,D177,2025-10-27,5000,Restricted,Mobile Wallet,P006,Received
+DN0004,D166,2025-05-13,1000,Unrestricted,Mobile Wallet,,Received
+DN0005,D293,2025-01-10,5000,Unrestricted,Online Payment,,Received
+DN0006,D274,2025-08-18,300,Unrestricted,Cash,,Received
+DN0007,D013,2025-04-01,300,Restricted,Bank Transfer,P002,Received
+DN0008,D083,2025-10-14,10000,Unrestricted,Bank Transfer,,Received
+DN0009,D152,2025-09-13,200,Restricted,Debit Card,P012,Received
+DN0010,D288,2025-06-08,2000,Unrestricted,Bank Transfer,,Received
+DN0011,D148,2025-03-22,1000,Restricted,Debit Card,P013,Received
+DN0012,D161,2025-09-27,5000,Restricted,Online Payment,P001,Received
+DN0013,D227,2025-06-10,2000,Unrestricted,Mobile Wallet,,Received
+DN0014,D101,2025-08-05,1000,Restricted,Debit Card,P010,Received
+DN0015,D039,2025-06-23,200,Restricted,Cash,P017,Received
+DN0016,D220,2024-11-30,300,Unrestricted,Bank Transfer,,Received
+DN0017,D131,2024-12-28,100,Unrestricted,Online Payment,,Failed
+DN0018,D021,2025-09-25,200,Unrestricted,Mobile Wallet,,Received
+DN0019,D155,2025-08-07,500,Unrestricted,Cash,,Received
+DN0020,D163,2025-10-22,500,Restricted,Cash,P017,Received
+DN0021,D082,2024-09-01,500,Unrestricted,Cash,,Received
+DN0022,D110,2025-03-17,1000,Unrestricted,Credit Card,,Received
+DN0023,D272,2024-02-05,500,Restricted,Online Payment,P004,Received
+DN0024,D124,2025-09-14,5000,Restricted,Online Payment,P002,Pending
+DN0025,D196,2025-04-20,5000,Restricted,Credit Card,P013,Received
+DN0026,D145,2025-03-16,100,Unrestricted,Mobile Wallet,,Received
+DN0027,D229,2025-10-10,500,Unrestricted,Online Payment,,Received
+DN0028,D264,2025-09-03,100,Restricted,Mobile Wallet,P006,Received
+DN0029,D034,2025-10-03,200,Restricted,Cash,P014,Received
+DN0030,D223,2025-10-21,1000,Restricted,Cash,P005,Received
+DN0031,D170,2025-10-16,100,Restricted,Bank Transfer,P002,Received
+DN0032,D286,2025-07-29,100,Restricted,Debit Card,P009,Received
+DN0033,D208,2025-08-17,500,Restricted,Online Payment,P013,Received
+DN0034,D004,2025-10-04,1000,Restricted,Online Payment,P002,Received
+DN0035,D184,2025-09-18,5000,Restricted,Online Payment,P010,Received
+DN0036,D045,2024-07-03,300,Unrestricted,Debit Card,,Received
+DN0037,D016,2024-07-15,500,Restricted,Online Payment,P005,Received
+DN0038,D280,2025-06-17,300,Restricted,Online Payment,P010,Pending
+DN0039,D192,2025-04-17,5000,Restricted,Cash,P005,Received
+DN0040,D294,2025-10-15,500,Restricted,Bank Transfer,P010,Received
+DN0041,D177,2025-01-25,200,Restricted,Bank Transfer,P006,Received
+DN0042,D130,2025-06-16,200,Restricted,Mobile Wallet,P002,Received
+DN0043,D282,2024-08-02,100,Restricted,Cash,P009,Received
+DN0044,D298,2025-10-04,500,Unrestricted,Credit Card,,Received
+DN0045,D121,2024-11-06,200,Restricted,Credit Card,P007,Received
+DN0046,D169,2025-10-02,1000,Unrestricted,Online Payment,,Received
+DN0047,D290,2025-04-05,500,Unrestricted,Debit Card,,Received
+DN0048,D161,2025-09-27,200,Restricted,Credit Card,P014,Received
+DN0049,D069,2025-10-06,1000,Unrestricted,Debit Card,,Received
+DN0050,D184,2025-10-18,1000,Unrestricted,Mobile Wallet,,Received
+DN0051,D042,2025-10-27,2000,Restricted,Credit Card,P007,Received
+DN0052,D040,2025-08-24,1000,Restricted,Online Payment,P017,Received
+DN0053,D298,2025-10-27,500,Restricted,Mobile Wallet,P002,Received
+DN0054,D277,2025-07-11,500,Restricted,Debit Card,P012,Received
+DN0055,D149,2025-06-16,200,Restricted,Credit Card,P013,Received
+DN0056,D123,2025-09-19,2000,Restricted,Bank Transfer,P017,Received
+DN0057,D092,2025-07-26,500,Restricted,Credit Card,P016,Received
+DN0058,D250,2025-08-08,200,Unrestricted,Credit Card,,Received
+DN0059,D106,2025-06-01,500,Unrestricted,Debit Card,,Received
+DN0060,D233,2025-10-28,2000,Restricted,Cash,P011,Received
+DN0061,D267,2025-10-22,1000,Unrestricted,Online Payment,,Received
+DN0062,D279,2025-10-08,500,Unrestricted,Online Payment,,Received
+DN0063,D040,2025-03-01,500,Unrestricted,Bank Transfer,,Received
+DN0064,D181,2025-09-29,2000,Unrestricted,Debit Card,,Received
+DN0065,D004,2025-10-03,500,Restricted,Bank Transfer,P015,Received
+DN0066,D264,2025-08-22,1000,Restricted,Bank Transfer,P005,Received
+DN0067,D061,2025-07-10,1000,Unrestricted,Credit Card,,Received
+DN0068,D247,2025-07-07,1000,Unrestricted,Bank Transfer,,Received
+DN0069,D211,2025-06-13,100,Restricted,Mobile Wallet,P005,Received
+DN0070,D069,2025-08-27,1000,Restricted,Cash,P005,Received
+DN0071,D093,2024-11-10,500,Unrestricted,Mobile Wallet,,Failed
+DN0072,D010,2025-03-16,2000,Unrestricted,Cash,,Received
+DN0073,D242,2025-04-10,2000,Restricted,Debit Card,P008,Received
+DN0074,D299,2025-09-14,2000,Restricted,Credit Card,P017,Received
+DN0075,D176,2025-04-29,5000,Restricted,Debit Card,P008,Received
+DN0076,D056,2025-10-30,100,Unrestricted,Bank Transfer,,Received
+DN0077,D091,2025-08-03,500,Restricted,Cash,P017,Received
+DN0078,D067,2025-09-23,5000,Restricted,Mobile Wallet,P014,Received
+DN0079,D023,2025-05-14,1000,Unrestricted,Bank Transfer,,Failed
+DN0080,D247,2025-02-11,2000,Unrestricted,Credit Card,,Received
+DN0081,D295,2024-08-02,100,Restricted,Debit Card,P009,Received
+DN0082,D043,2025-10-27,300,Unrestricted,Credit Card,,Received
+DN0083,D004,2025-09-16,500,Restricted,Cash,P017,Received
+DN0084,D106,2025-07-19,1000,Unrestricted,Debit Card,,Received
+DN0085,D080,2024-06-16,500,Unrestricted,Credit Card,,Received
+DN0086,D217,2025-10-29,500,Unrestricted,Online Payment,,Received
+DN0087,D105,2024-12-30,500,Unrestricted,Bank Transfer,,Received
+DN0088,D285,2025-01-10,500,Unrestricted,Mobile Wallet,,Received
+DN0089,D204,2024-10-23,1000,Restricted,Debit Card,P008,Received
+DN0090,D083,2025-07-13,200,Unrestricted,Credit Card,,Received
+DN0091,D027,2025-08-07,200,Restricted,Bank Transfer,P003,Received
+DN0092,D223,2025-10-07,100,Unrestricted,Bank Transfer,,Received
+DN0093,D020,2025-10-08,1000,Unrestricted,Mobile Wallet,,Received
+DN0094,D147,2024-09-06,1000,Restricted,Online Payment,P006,Received
+DN0095,D006,2025-08-10,200,Unrestricted,Bank Transfer,,Received
+DN0096,D262,2025-08-06,500,Restricted,Online Payment,P006,Received
+DN0097,D123,2025-09-22,1000,Restricted,Credit Card,P003,Received
+DN0098,D181,2025-04-12,1000,Unrestricted,Mobile Wallet,,Received
+DN0099,D008,2025-10-28,1000,Restricted,Mobile Wallet,P003,Received
+DN0100,D287,2024-11-25,5000,Unrestricted,Credit Card,,Failed
+DN0101,D142,2025-04-15,200,Restricted,Debit Card,P015,Received
+DN0102,D134,2025-10-30,200,Restricted,Mobile Wallet,P003,Received
+DN0103,D060,2025-03-07,2000,Unrestricted,Mobile Wallet,,Received
+DN0104,D295,2025-03-26,300,Unrestricted,Debit Card,,Received
+DN0105,D125,2025-07-30,1000,Unrestricted,Online Payment,,Received
+DN0106,D015,2025-07-25,500,Unrestricted,Cash,,Received
+DN0107,D113,2025-10-18,1000,Restricted,Debit Card,P011,Failed
+DN0108,D265,2025-10-27,500,Unrestricted,Bank Transfer,,Received
+DN0109,D205,2024-07-05,1000,Unrestricted,Cash,,Received
+DN0110,D092,2025-07-27,500,Unrestricted,Bank Transfer,,Pending
+DN0111,D138,2025-09-23,200,Restricted,Online Payment,P016,Received
+DN0112,D124,2024-12-10,2000,Restricted,Bank Transfer,P008,Received
+DN0113,D183,2025-05-14,200,Restricted,Cash,P004,Received
+DN0114,D253,2024-08-19,1000,Restricted,Credit Card,P016,Received
+DN0115,D253,2024-05-31,2000,Unrestricted,Debit Card,,Received
+DN0116,D262,2025-10-12,300,Restricted,Cash,P005,Received
+DN0117,D217,2025-10-22,500,Restricted,Credit Card,P017,Received
+DN0118,D090,2025-10-23,500,Restricted,Debit Card,P017,Received
+DN0119,D005,2025-07-07,100,Restricted,Mobile Wallet,P013,Received
+DN0120,D186,2025-04-25,1000,Unrestricted,Bank Transfer,,Received
+DN0121,D122,2025-09-14,300,Unrestricted,Credit Card,,Received
+DN0122,D218,2025-10-11,200,Unrestricted,Credit Card,,Received
+DN0123,D144,2025-10-02,500,Restricted,Cash,P008,Received
+DN0124,D121,2025-09-19,500,Unrestricted,Bank Transfer,,Received
+DN0125,D077,2024-10-18,500,Restricted,Debit Card,P006,Received
+DN0126,D265,2025-10-28,500,Unrestricted,Debit Card,,Received
+DN0127,D288,2025-08-25,2000,Restricted,Cash,P013,Received
+DN0128,D031,2025-10-09,200,Unrestricted,Debit Card,,Received
+DN0129,D050,2024-12-24,500,Unrestricted,Credit Card,,Received
+DN0130,D287,2025-08-17,500,Unrestricted,Credit Card,,Received
+DN0131,D063,2025-10-23,300,Restricted,Credit Card,P006,Received
+DN0132,D262,2025-02-14,500,Unrestricted,Cash,,Received
+DN0133,D147,2024-12-09,500,Restricted,Online Payment,P006,Received
+DN0134,D173,2025-05-04,500,Unrestricted,Cash,,Received
+DN0135,D176,2025-05-15,200,Unrestricted,Online Payment,,Received
+DN0136,D137,2025-10-06,1000,Unrestricted,Credit Card,,Pending
+DN0137,D186,2025-07-08,1000,Unrestricted,Debit Card,,Received
+DN0138,D012,2025-03-07,200,Restricted,Online Payment,P009,Received
+DN0139,D041,2025-07-20,200,Unrestricted,Cash,,Received
+DN0140,D243,2025-07-01,500,Restricted,Mobile Wallet,P013,Received
+DN0141,D043,2025-10-22,200,Restricted,Online Payment,P003,Failed
+DN0142,D200,2025-07-20,300,Restricted,Debit Card,P010,Received
+DN0143,D068,2025-08-01,500,Restricted,Cash,P001,Received
+DN0144,D167,2024-09-20,2000,Unrestricted,Mobile Wallet,,Failed
+DN0145,D281,2025-10-12,500,Restricted,Online Payment,P015,Received
+DN0146,D289,2025-09-19,500,Unrestricted,Credit Card,,Received
+DN0147,D117,2025-10-26,2000,Unrestricted,Credit Card,,Received
+DN0148,D134,2025-10-28,200,Restricted,Mobile Wallet,P001,Received
+DN0149,D070,2025-08-07,300,Unrestricted,Mobile Wallet,,Received
+DN0150,D252,2025-01-12,5000,Unrestricted,Credit Card,,Received
+DN0151,D221,2025-10-19,2000,Restricted,Mobile Wallet,P001,Received
+DN0152,D211,2025-07-16,2000,Unrestricted,Debit Card,,Received
+DN0153,D200,2025-05-28,2000,Restricted,Cash,P009,Received
+DN0154,D123,2025-10-24,500,Unrestricted,Credit Card,,Received
+DN0155,D273,2025-06-11,2000,Unrestricted,Bank Transfer,,Received
+DN0156,D094,2025-02-21,200,Restricted,Mobile Wallet,P015,Received
+DN0157,D252,2025-09-30,200,Restricted,Cash,P005,Failed
+DN0158,D012,2025-09-17,200,Restricted,Credit Card,P010,Received
+DN0159,D225,2024-08-04,1000,Restricted,Bank Transfer,P003,Received
+DN0160,D112,2025-08-09,300,Unrestricted,Debit Card,,Cancelled
+DN0161,D238,2025-03-05,1000,Restricted,Cash,P011,Received
+DN0162,D075,2025-09-20,100,Unrestricted,Cash,,Received
+DN0163,D093,2024-12-15,200,Unrestricted,Debit Card,,Received
+DN0164,D063,2025-07-28,10000,Restricted,Debit Card,P013,Received
+DN0165,D018,2025-08-23,200,Restricted,Online Payment,P017,Cancelled
+DN0166,D243,2025-06-21,300,Unrestricted,Credit Card,,Received
+DN0167,D022,2024-07-04,1000,Restricted,Debit Card,P009,Received
+DN0168,D102,2025-06-04,300,Restricted,Cash,P007,Received
+DN0169,D223,2025-10-17,300,Restricted,Mobile Wallet,P009,Received
+DN0170,D125,2025-07-15,100,Restricted,Online Payment,P016,Received
+DN0171,D191,2024-08-05,1000,Restricted,Debit Card,P006,Received
+DN0172,D174,2025-08-13,5000,Restricted,Credit Card,P002,Received
+DN0173,D275,2025-10-11,2000,Restricted,Bank Transfer,P016,Received
+DN0174,D286,2025-07-02,2000,Unrestricted,Debit Card,,Received
+DN0175,D011,2024-10-07,1000,Unrestricted,Online Payment,,Received
+DN0176,D021,2025-04-18,500,Unrestricted,Mobile Wallet,,Received
+DN0177,D251,2025-01-21,200,Restricted,Credit Card,P012,Received
+DN0178,D141,2025-10-09,2000,Restricted,Mobile Wallet,P003,Received
+DN0179,D152,2024-07-04,2000,Unrestricted,Debit Card,,Received
+DN0180,D260,2025-06-19,300,Restricted,Mobile Wallet,P001,Received
+DN0181,D123,2025-09-21,300,Restricted,Bank Transfer,P013,Received
+DN0182,D255,2025-01-17,1000,Restricted,Credit Card,P010,Received
+DN0183,D165,2024-04-04,200,Restricted,Bank Transfer,P002,Received
+DN0184,D017,2025-05-03,200,Unrestricted,Bank Transfer,,Received
+DN0185,D293,2024-08-29,1000,Unrestricted,Online Payment,,Received
+DN0186,D132,2025-03-29,100,Restricted,Cash,P003,Failed
+DN0187,D107,2025-09-05,1000,Restricted,Online Payment,P015,Received
+DN0188,D286,2024-11-18,1000,Unrestricted,Credit Card,,Received
+DN0189,D030,2024-09-24,2000,Unrestricted,Mobile Wallet,,Received
+DN0190,D037,2025-08-16,2000,Restricted,Mobile Wallet,P007,Received
+DN0191,D119,2025-03-02,500,Restricted,Mobile Wallet,P007,Received
+DN0192,D292,2025-10-13,1000,Restricted,Online Payment,P014,Received
+DN0193,D296,2025-06-28,300,Unrestricted,Online Payment,,Received
+DN0194,D054,2025-06-11,200,Restricted,Mobile Wallet,P013,Received
+DN0195,D081,2025-05-26,500,Unrestricted,Credit Card,,Pending
+DN0196,D282,2024-09-16,10000,Unrestricted,Credit Card,,Received
+DN0197,D221,2025-05-16,2000,Unrestricted,Mobile Wallet,,Received
+DN0198,D280,2024-04-04,200,Unrestricted,Credit Card,,Failed
+DN0199,D230,2025-07-01,5000,Restricted,Credit Card,P002,Received
+DN0200,D266,2025-01-15,200,Unrestricted,Cash,,Received
+DN0201,D114,2025-05-21,200,Unrestricted,Cash,,Received
+DN0202,D142,2025-02-13,5000,Restricted,Cash,P004,Received
+DN0203,D080,2025-05-15,200,Unrestricted,Mobile Wallet,,Received
+DN0204,D132,2025-05-23,2000,Restricted,Mobile Wallet,P013,Pending
+DN0205,D040,2025-09-02,1000,Unrestricted,Bank Transfer,,Received
+DN0206,D296,2025-09-18,2000,Restricted,Cash,P010,Received
+DN0207,D296,2025-04-02,300,Restricted,Credit Card,P011,Received
+DN0208,D223,2025-09-03,500,Restricted,Online Payment,P008,Received
+DN0209,D006,2025-10-26,1000,Unrestricted,Cash,,Received
+DN0210,D022,2025-01-09,300,Restricted,Mobile Wallet,P011,Received
+DN0211,D079,2024-10-25,100,Unrestricted,Debit Card,,Received
+DN0212,D295,2025-01-14,500,Restricted,Credit Card,P014,Received
+DN0213,D076,2025-10-11,200,Restricted,Mobile Wallet,P016,Received
+DN0214,D281,2025-06-05,300,Restricted,Mobile Wallet,P013,Received
+DN0215,D067,2025-10-08,1000,Unrestricted,Mobile Wallet,,Received
+DN0216,D203,2024-03-12,1000,Restricted,Bank Transfer,P017,Received
+DN0217,D137,2025-07-10,1000,Unrestricted,Online Payment,,Pending
+DN0218,D046,2025-10-30,200,Unrestricted,Debit Card,,Received
+DN0219,D098,2024-11-22,300,Restricted,Bank Transfer,P010,Cancelled
+DN0220,D227,2024-08-13,1000,Unrestricted,Cash,,Pending
+DN0221,D120,2025-10-30,200,Unrestricted,Bank Transfer,,Received
+DN0222,D044,2024-09-16,200,Restricted,Mobile Wallet,P008,Pending
+DN0223,D148,2024-10-27,100,Restricted,Debit Card,P010,Received
+DN0224,D170,2025-10-06,200,Restricted,Mobile Wallet,P007,Received
+DN0225,D133,2024-12-21,500,Restricted,Debit Card,P001,Received
+DN0226,D270,2025-09-13,100,Restricted,Credit Card,P002,Received
+DN0227,D139,2025-09-06,100,Restricted,Debit Card,P003,Received
+DN0228,D185,2025-04-29,2000,Restricted,Online Payment,P010,Received
+DN0229,D195,2025-05-28,500,Restricted,Debit Card,P011,Received
+DN0230,D273,2025-03-19,100,Restricted,Debit Card,P017,Received
+DN0231,D012,2025-08-12,100,Unrestricted,Credit Card,,Received
+DN0232,D081,2025-03-15,100,Unrestricted,Credit Card,,Received
+DN0233,D121,2024-05-22,10000,Unrestricted,Cash,,Received
+DN0234,D199,2025-08-24,2000,Restricted,Bank Transfer,P009,Received
+DN0235,D202,2024-10-31,1000,Restricted,Mobile Wallet,P013,Failed
+DN0236,D117,2025-10-27,500,Restricted,Credit Card,P014,Pending
+DN0237,D169,2025-08-27,500,Restricted,Online Payment,P007,Received
+DN0238,D278,2025-10-30,1000,Restricted,Credit Card,P005,Received
+DN0239,D269,2024-07-03,5000,Unrestricted,Bank Transfer,,Received
+DN0240,D290,2025-08-14,5000,Unrestricted,Cash,,Received
+DN0241,D061,2025-10-21,200,Restricted,Credit Card,P001,Pending
+DN0242,D212,2025-04-05,5000,Unrestricted,Debit Card,,Received
+DN0243,D141,2025-08-16,200,Restricted,Bank Transfer,P004,Received
+DN0244,D137,2025-10-01,1000,Restricted,Bank Transfer,P008,Received
+DN0245,D184,2025-06-05,100,Unrestricted,Bank Transfer,,Received
+DN0246,D241,2024-03-30,1000,Unrestricted,Bank Transfer,,Received
+DN0247,D252,2024-10-18,500,Restricted,Bank Transfer,P007,Received
+DN0248,D008,2025-10-21,5000,Unrestricted,Bank Transfer,,Received
+DN0249,D104,2024-09-05,1000,Restricted,Debit Card,P006,Received
+DN0250,D251,2025-06-11,1000,Unrestricted,Bank Transfer,,Received
+DN0251,D022,2025-01-16,1000,Unrestricted,Online Payment,,Received
+DN0252,D293,2025-01-15,500,Restricted,Cash,P017,Received
+DN0253,D022,2024-12-18,2000,Restricted,Mobile Wallet,P017,Received
+DN0254,D021,2025-09-06,500,Restricted,Credit Card,P007,Received
+DN0255,D156,2025-05-08,1000,Unrestricted,Debit Card,,Received
+DN0256,D151,2025-08-28,1000,Restricted,Bank Transfer,P017,Received
+DN0257,D232,2025-10-24,100,Restricted,Mobile Wallet,P006,Failed
+DN0258,D280,2025-08-17,200,Unrestricted,Credit Card,,Received
+DN0259,D092,2025-06-20,500,Restricted,Cash,P015,Received
+DN0260,D084,2025-08-07,1000,Restricted,Cash,P003,Received
+DN0261,D186,2025-08-27,100,Unrestricted,Online Payment,,Received
+DN0262,D262,2025-08-30,1000,Restricted,Mobile Wallet,P013,Received
+DN0263,D088,2025-10-25,5000,Restricted,Bank Transfer,P006,Received
+DN0264,D027,2025-10-05,500,Unrestricted,Online Payment,,Received
+DN0265,D229,2025-10-21,300,Restricted,Bank Transfer,P004,Failed
+DN0266,D002,2025-06-17,1000,Unrestricted,Cash,,Received
+DN0267,D256,2025-07-18,500,Restricted,Bank Transfer,P016,Received
+DN0268,D244,2025-09-18,500,Unrestricted,Cash,,Received
+DN0269,D004,2025-09-06,200,Unrestricted,Mobile Wallet,,Received
+DN0270,D107,2025-08-03,100,Restricted,Online Payment,P002,Received
+DN0271,D075,2025-07-29,2000,Unrestricted,Credit Card,,Pending
+DN0272,D026,2025-07-16,200,Restricted,Online Payment,P006,Received
+DN0273,D294,2025-06-25,2000,Restricted,Online Payment,P015,Received
+DN0274,D019,2025-01-26,100,Unrestricted,Credit Card,,Received
+DN0275,D195,2025-09-02,2000,Unrestricted,Mobile Wallet,,Received
+DN0276,D242,2025-02-09,200,Unrestricted,Credit Card,,Received
+DN0277,D269,2025-06-04,200,Restricted,Cash,P002,Received
+DN0278,D271,2025-07-08,10000,Unrestricted,Online Payment,,Received
+DN0279,D148,2025-09-15,500,Unrestricted,Credit Card,,Received
+DN0280,D182,2025-04-08,5000,Unrestricted,Mobile Wallet,,Received
+DN0281,D255,2025-07-08,500,Restricted,Online Payment,P008,Received
+DN0282,D100,2025-09-04,100,Restricted,Online Payment,P015,Received
+DN0283,D107,2025-07-16,2000,Unrestricted,Debit Card,,Received
+DN0284,D180,2025-08-30,500,Restricted,Online Payment,P001,Received
+DN0285,D145,2025-07-13,300,Restricted,Credit Card,P010,Received
+DN0286,D166,2025-10-23,1000,Restricted,Credit Card,P011,Received
+DN0287,D292,2025-06-08,1000,Restricted,Bank Transfer,P006,Received
+DN0288,D174,2025-10-24,5000,Unrestricted,Debit Card,,Received
+DN0289,D070,2025-05-18,500,Unrestricted,Mobile Wallet,,Pending
+DN0290,D237,2025-09-20,2000,Unrestricted,Online Payment,,Received
+DN0291,D267,2025-09-03,300,Unrestricted,Mobile Wallet,,Received
+DN0292,D107,2025-07-20,500,Unrestricted,Credit Card,,Received
+DN0293,D077,2025-01-18,300,Restricted,Debit Card,P011,Received
+DN0294,D085,2025-09-07,500,Unrestricted,Bank Transfer,,Received
+DN0295,D158,2025-10-25,1000,Unrestricted,Online Payment,,Received
+DN0296,D212,2025-09-06,100,Restricted,Debit Card,P012,Received
+DN0297,D155,2025-01-03,200,Unrestricted,Bank Transfer,,Received
+DN0298,D020,2025-09-14,1000,Restricted,Mobile Wallet,P015,Received
+DN0299,D248,2024-11-20,5000,Restricted,Credit Card,P007,Pending
+DN0300,D269,2024-02-01,300,Unrestricted,Bank Transfer,,Received
+DN0301,D051,2025-09-29,2000,Restricted,Online Payment,P007,Received
+DN0302,D199,2025-01-25,1000,Restricted,Credit Card,P001,Failed
+DN0303,D045,2024-03-06,300,Restricted,Mobile Wallet,P004,Received
+DN0304,D160,2024-12-05,100,Unrestricted,Online Payment,,Pending
+DN0305,D165,2024-07-08,200,Unrestricted,Credit Card,,Received
+DN0306,D226,2025-08-18,1000,Unrestricted,Bank Transfer,,Received
+DN0307,D059,2025-10-23,100,Restricted,Mobile Wallet,P007,Received
+DN0308,D164,2025-08-10,300,Unrestricted,Mobile Wallet,,Received
+DN0309,D037,2025-08-17,300,Unrestricted,Mobile Wallet,,Received
+DN0310,D067,2025-10-19,100,Restricted,Debit Card,P004,Received
+DN0311,D219,2025-08-25,300,Unrestricted,Mobile Wallet,,Received
+DN0312,D171,2025-07-31,2000,Restricted,Mobile Wallet,P015,Received
+DN0313,D240,2025-10-02,100,Unrestricted,Online Payment,,Received
+DN0314,D239,2025-05-13,500,Restricted,Mobile Wallet,P005,Received
+DN0315,D187,2025-07-13,300,Unrestricted,Credit Card,,Received
+DN0316,D016,2025-03-20,100,Restricted,Debit Card,P012,Received
+DN0317,D088,2025-09-05,300,Unrestricted,Mobile Wallet,,Received
+DN0318,D261,2025-09-19,200,Restricted,Mobile Wallet,P011,Received
+DN0319,D155,2025-10-13,500,Unrestricted,Mobile Wallet,,Received
+DN0320,D125,2025-08-10,500,Unrestricted,Debit Card,,Received
+DN0321,D107,2025-08-17,2000,Unrestricted,Debit Card,,Received
+DN0322,D176,2024-10-05,500,Restricted,Online Payment,P006,Received
+DN0323,D294,2025-04-09,2000,Restricted,Credit Card,P015,Received
+DN0324,D228,2024-12-15,200,Unrestricted,Cash,,Received
+DN0325,D195,2025-10-18,300,Restricted,Bank Transfer,P003,Received
+DN0326,D298,2025-09-27,5000,Restricted,Online Payment,P005,Received
+DN0327,D273,2025-04-22,300,Unrestricted,Bank Transfer,,Received
+DN0328,D163,2025-10-20,300,Unrestricted,Debit Card,,Received
+DN0329,D177,2025-04-17,10000,Restricted,Debit Card,P017,Received
+DN0330,D151,2025-09-24,100,Restricted,Online Payment,P001,Received
+DN0331,D184,2025-10-26,200,Unrestricted,Cash,,Received
+DN0332,D202,2024-08-16,1000,Unrestricted,Debit Card,,Received
+DN0333,D280,2024-11-30,200,Restricted,Bank Transfer,P016,Received
+DN0334,D197,2025-10-14,2000,Unrestricted,Debit Card,,Received
+DN0335,D065,2025-04-28,200,Restricted,Bank Transfer,P001,Received
+DN0336,D250,2025-10-20,1000,Restricted,Bank Transfer,P003,Received
+DN0337,D213,2025-09-05,2000,Unrestricted,Mobile Wallet,,Received
+DN0338,D261,2024-09-12,500,Unrestricted,Debit Card,,Received
+DN0339,D096,2025-02-09,500,Restricted,Online Payment,P016,Received
+DN0340,D257,2024-05-21,300,Unrestricted,Cash,,Cancelled
+DN0341,D291,2025-07-13,500,Unrestricted,Cash,,Received
+DN0342,D041,2025-08-11,200,Unrestricted,Debit Card,,Received
+DN0343,D268,2025-04-09,2000,Restricted,Debit Card,P008,Received
+DN0344,D040,2025-10-08,1000,Unrestricted,Mobile Wallet,,Received
+DN0345,D176,2024-09-13,500,Restricted,Debit Card,P016,Received
+DN0346,D241,2024-09-19,500,Unrestricted,Debit Card,,Received
+DN0347,D151,2025-08-14,300,Restricted,Online Payment,P010,Received
+DN0348,D134,2025-10-27,100,Unrestricted,Mobile Wallet,,Received
+DN0349,D027,2025-01-02,1000,Unrestricted,Online Payment,,Received
+DN0350,D147,2025-08-03,500,Restricted,Cash,P017,Received
+DN0351,D143,2025-02-10,300,Unrestricted,Credit Card,,Received
+DN0352,D008,2025-10-28,1000,Restricted,Online Payment,P005,Received
+DN0353,D090,2025-09-13,300,Restricted,Bank Transfer,P016,Received
+DN0354,D017,2024-12-02,300,Restricted,Mobile Wallet,P005,Failed
+DN0355,D079,2025-08-13,2000,Unrestricted,Debit Card,,Received
+DN0356,D226,2025-09-17,1000,Restricted,Mobile Wallet,P007,Received
+DN0357,D177,2025-09-17,100,Unrestricted,Cash,,Received
+DN0358,D238,2025-03-30,300,Unrestricted,Debit Card,,Received
+DN0359,D273,2025-06-01,200,Unrestricted,Debit Card,,Received
+DN0360,D272,2024-06-06,2000,Restricted,Debit Card,P010,Received
+DN0361,D162,2025-10-21,5000,Restricted,Mobile Wallet,P004,Received
+DN0362,D222,2024-11-08,1000,Unrestricted,Credit Card,,Received
+DN0363,D051,2025-10-30,300,Unrestricted,Debit Card,,Received
+DN0364,D124,2025-03-30,1000,Restricted,Credit Card,P017,Received
+DN0365,D093,2025-10-14,300,Restricted,Cash,P001,Received
+DN0366,D051,2025-06-29,500,Unrestricted,Credit Card,,Received
+DN0367,D146,2024-10-20,300,Restricted,Mobile Wallet,P001,Received
+DN0368,D112,2025-05-12,5000,Restricted,Cash,P004,Received
+DN0369,D067,2025-09-19,300,Restricted,Online Payment,P004,Received
+DN0370,D151,2025-09-01,500,Restricted,Credit Card,P015,Received
+DN0371,D166,2025-08-29,300,Restricted,Cash,P009,Received
+DN0372,D171,2024-08-25,10000,Unrestricted,Credit Card,,Received
+DN0373,D036,2025-10-13,500,Restricted,Bank Transfer,P013,Received
+DN0374,D056,2025-10-28,200,Unrestricted,Bank Transfer,,Received
+DN0375,D055,2025-10-29,5000,Unrestricted,Cash,,Received
+DN0376,D037,2025-04-14,500,Unrestricted,Debit Card,,Received
+DN0377,D255,2025-07-09,200,Restricted,Online Payment,P002,Received
+DN0378,D078,2025-05-31,1000,Unrestricted,Mobile Wallet,,Received
+DN0379,D252,2025-09-01,500,Unrestricted,Online Payment,,Received
+DN0380,D036,2025-10-15,500,Restricted,Online Payment,P013,Received
+DN0381,D247,2024-09-23,200,Unrestricted,Credit Card,,Received
+DN0382,D206,2025-07-13,100,Restricted,Mobile Wallet,P012,Received
+DN0383,D175,2025-10-09,100,Unrestricted,Credit Card,,Received
+DN0384,D091,2025-08-11,500,Unrestricted,Online Payment,,Received
+DN0385,D200,2025-06-14,2000,Unrestricted,Debit Card,,Received
+DN0386,D225,2024-08-25,1000,Restricted,Bank Transfer,P002,Received
+DN0387,D123,2025-09-26,500,Restricted,Debit Card,P010,Received
+DN0388,D231,2024-06-26,5000,Restricted,Credit Card,P002,Received
+DN0389,D022,2025-07-07,500,Restricted,Debit Card,P017,Failed
+DN0390,D275,2025-08-09,200,Restricted,Cash,P003,Received
+DN0391,D251,2025-02-10,1000,Unrestricted,Mobile Wallet,,Received
+DN0392,D067,2025-10-20,100,Restricted,Cash,P010,Received
+DN0393,D088,2025-08-28,2000,Restricted,Cash,P004,Received
+DN0394,D113,2025-06-03,100,Restricted,Credit Card,P014,Received
+DN0395,D206,2025-01-04,300,Restricted,Bank Transfer,P011,Received
+DN0396,D089,2025-08-28,300,Restricted,Bank Transfer,P009,Received
+DN0397,D087,2024-11-08,1000,Restricted,Bank Transfer,P015,Pending
+DN0398,D021,2025-05-05,200,Unrestricted,Bank Transfer,,Received
+DN0399,D250,2025-05-31,100,Restricted,Cash,P006,Received
+DN0400,D146,2025-07-22,500,Unrestricted,Online Payment,,Received
+DN0401,D074,2024-12-03,1000,Unrestricted,Debit Card,,Received
+DN0402,D090,2025-09-21,1000,Restricted,Online Payment,P006,Received
+DN0403,D046,2025-10-29,1000,Unrestricted,Credit Card,,Received
+DN0404,D286,2025-09-15,200,Restricted,Cash,P017,Received
+DN0405,D277,2025-10-25,500,Unrestricted,Online Payment,,Received
+DN0406,D142,2025-06-04,100,Restricted,Online Payment,P005,Received
+DN0407,D243,2025-07-26,500,Restricted,Cash,P002,Received
+DN0408,D146,2025-06-04,200,Unrestricted,Credit Card,,Received
+DN0409,D233,2025-09-01,100,Restricted,Bank Transfer,P006,Received
+DN0410,D249,2025-05-30,500,Restricted,Online Payment,P008,Received
+DN0411,D297,2025-04-22,300,Restricted,Bank Transfer,P011,Received
+DN0412,D167,2025-02-28,200,Restricted,Bank Transfer,P014,Received
+DN0413,D113,2025-06-10,100,Unrestricted,Cash,,Pending
+DN0414,D075,2025-08-08,200,Unrestricted,Bank Transfer,,Received
+DN0415,D070,2025-07-27,500,Restricted,Credit Card,P012,Received
+DN0416,D066,2024-12-25,100,Restricted,Bank Transfer,P009,Received
+DN0417,D239,2025-07-19,500,Restricted,Bank Transfer,P011,Pending
+DN0418,D081,2025-06-08,2000,Restricted,Cash,P008,Received
+DN0419,D268,2025-09-30,500,Restricted,Debit Card,P016,Received
+DN0420,D220,2024-08-17,1000,Restricted,Credit Card,P008,Received
+DN0421,D114,2025-06-09,2000,Restricted,Debit Card,P001,Cancelled
+DN0422,D021,2025-01-28,10000,Restricted,Mobile Wallet,P014,Received
+DN0423,D051,2025-09-15,500,Restricted,Mobile Wallet,P003,Received
+DN0424,D209,2025-01-05,5000,Restricted,Credit Card,P012,Received
+DN0425,D047,2025-06-16,100,Unrestricted,Bank Transfer,,Received
+DN0426,D293,2024-04-10,1000,Restricted,Debit Card,P015,Received
+DN0427,D208,2025-08-27,200,Unrestricted,Online Payment,,Received
+DN0428,D001,2025-01-27,2000,Restricted,Online Payment,P013,Received
+DN0429,D017,2025-03-26,300,Unrestricted,Online Payment,,Failed
+DN0430,D278,2025-10-27,500,Restricted,Mobile Wallet,P003,Pending
+DN0431,D029,2025-08-14,500,Unrestricted,Cash,,Received
+DN0432,D188,2025-08-12,500,Restricted,Credit Card,P012,Received
+DN0433,D287,2025-04-01,1000,Restricted,Credit Card,P005,Received
+DN0434,D059,2024-11-02,1000,Restricted,Credit Card,P008,Received
+DN0435,D137,2025-09-03,500,Unrestricted,Credit Card,,Received
+DN0436,D191,2024-10-03,300,Unrestricted,Mobile Wallet,,Received
+DN0437,D063,2024-09-27,500,Unrestricted,Debit Card,,Received
+DN0438,D034,2025-10-08,200,Unrestricted,Cash,,Received
+DN0439,D092,2025-08-02,300,Restricted,Bank Transfer,P004,Received
+DN0440,D076,2025-10-20,500,Restricted,Online Payment,P017,Received
+DN0441,D214,2025-02-15,5000,Restricted,Credit Card,P016,Received
+DN0442,D011,2025-10-02,300,Restricted,Bank Transfer,P001,Received
+DN0443,D267,2025-09-08,1000,Unrestricted,Mobile Wallet,,Received
+DN0444,D168,2025-10-08,500,Unrestricted,Debit Card,,Received
+DN0445,D068,2025-09-22,2000,Unrestricted,Bank Transfer,,Received
+DN0446,D117,2025-10-24,500,Unrestricted,Cash,,Received
+DN0447,D146,2025-04-06,500,Restricted,Online Payment,P006,Received
+DN0448,D094,2024-09-28,10000,Restricted,Bank Transfer,P006,Received
+DN0449,D163,2025-10-07,500,Unrestricted,Credit Card,,Received
+DN0450,D106,2025-07-05,500,Restricted,Credit Card,P011,Received
+DN0451,D230,2025-05-25,500,Restricted,Cash,P010,Pending
+DN0452,D208,2025-07-13,5000,Restricted,Credit Card,P015,Received
+DN0453,D280,2025-05-29,10000,Unrestricted,Online Payment,,Received
+DN0454,D243,2025-08-19,2000,Restricted,Credit Card,P015,Received
+DN0455,D246,2025-10-02,5000,Restricted,Credit Card,P004,Received
+DN0456,D113,2025-10-07,500,Restricted,Cash,P011,Received
+DN0457,D100,2025-04-11,500,Restricted,Bank Transfer,P009,Received
+DN0458,D276,2025-05-25,2000,Restricted,Debit Card,P017,Received
+DN0459,D163,2025-10-07,1000,Restricted,Debit Card,P012,Received
+DN0460,D219,2025-09-12,300,Unrestricted,Cash,,Received
+DN0461,D180,2025-10-28,300,Unrestricted,Mobile Wallet,,Received
+DN0462,D228,2025-08-28,1000,Unrestricted,Debit Card,,Received
+DN0463,D218,2025-10-25,1000,Unrestricted,Bank Transfer,,Received
+DN0464,D045,2024-10-20,200,Unrestricted,Debit Card,,Cancelled
+DN0465,D269,2024-04-09,10000,Restricted,Cash,P013,Received
+DN0466,D140,2025-06-06,500,Unrestricted,Online Payment,,Received
+DN0467,D071,2025-04-12,200,Unrestricted,Credit Card,,Received
+DN0468,D022,2024-10-19,2000,Unrestricted,Mobile Wallet,,Received
+DN0469,D287,2025-03-04,1000,Restricted,Cash,P001,Received
+DN0470,D154,2025-09-23,5000,Unrestricted,Cash,,Received
+DN0471,D148,2024-03-02,500,Unrestricted,Online Payment,,Received
+DN0472,D015,2025-07-26,200,Unrestricted,Debit Card,,Cancelled
+DN0473,D035,2025-07-06,500,Unrestricted,Mobile Wallet,,Received
+DN0474,D224,2025-03-24,2000,Unrestricted,Online Payment,,Received
+DN0475,D192,2025-05-12,500,Restricted,Bank Transfer,P009,Received
+DN0476,D075,2025-04-28,300,Restricted,Bank Transfer,P012,Received
+DN0477,D185,2025-06-06,500,Unrestricted,Cash,,Received
+DN0478,D272,2025-03-07,1000,Restricted,Bank Transfer,P017,Received
+DN0479,D094,2025-04-20,1000,Restricted,Credit Card,P011,Received
+DN0480,D155,2025-06-07,300,Unrestricted,Cash,,Received
+DN0481,D181,2025-06-04,2000,Restricted,Mobile Wallet,P005,Received
+DN0482,D249,2025-10-06,500,Restricted,Bank Transfer,P004,Received
+DN0483,D114,2025-05-22,2000,Restricted,Debit Card,P014,Pending
+DN0484,D060,2025-07-07,2000,Restricted,Credit Card,P016,Received
+DN0485,D186,2024-09-06,200,Unrestricted,Mobile Wallet,,Received
+DN0486,D176,2025-08-29,200,Unrestricted,Cash,,Received
+DN0487,D061,2025-06-23,200,Restricted,Credit Card,P008,Received
+DN0488,D067,2025-09-06,10000,Unrestricted,Online Payment,,Received
+DN0489,D058,2024-12-06,100,Unrestricted,Debit Card,,Received
+DN0490,D056,2025-10-25,100,Restricted,Cash,P016,Pending
+DN0491,D023,2025-04-23,100,Restricted,Cash,P004,Pending
+DN0492,D106,2025-07-24,500,Restricted,Online Payment,P006,Received
+DN0493,D047,2025-09-26,200,Unrestricted,Mobile Wallet,,Received
+DN0494,D083,2025-07-27,2000,Restricted,Mobile Wallet,P017,Received
+DN0495,D297,2025-02-16,1000,Restricted,Credit Card,P007,Received
+DN0496,D276,2025-05-08,100,Restricted,Mobile Wallet,P007,Received
+DN0497,D244,2025-02-02,300,Restricted,Online Payment,P015,Failed
+DN0498,D093,2024-11-23,2000,Unrestricted,Debit Card,,Received
+DN0499,D117,2025-10-26,500,Unrestricted,Cash,,Received
+DN0500,D267,2025-10-11,200,Unrestricted,Online Payment,,Received
+DN0501,D021,2025-09-22,100,Unrestricted,Cash,,Received
+DN0502,D234,2025-09-21,1000,Unrestricted,Online Payment,,Cancelled
+DN0503,D228,2025-03-21,200,Unrestricted,Credit Card,,Cancelled
+DN0504,D220,2025-03-12,200,Restricted,Online Payment,P016,Received
+DN0505,D007,2025-09-28,10000,Unrestricted,Online Payment,,Received
+DN0506,D225,2024-11-22,500,Restricted,Bank Transfer,P004,Received
+DN0507,D053,2025-05-21,1000,Restricted,Credit Card,P003,Cancelled
+DN0508,D174,2025-07-28,200,Unrestricted,Cash,,Received
+DN0509,D218,2025-10-30,1000,Unrestricted,Online Payment,,Received
+DN0510,D140,2025-06-06,1000,Unrestricted,Credit Card,,Received
+DN0511,D208,2025-06-24,10000,Unrestricted,Bank Transfer,,Received
+DN0512,D056,2025-10-29,200,Unrestricted,Debit Card,,Received
+DN0513,D069,2025-07-31,100,Restricted,Debit Card,P003,Received
+DN0514,D092,2025-07-04,300,Unrestricted,Bank Transfer,,Received
+DN0515,D050,2025-01-05,1000,Unrestricted,Debit Card,,Received
+DN0516,D255,2024-10-24,500,Unrestricted,Mobile Wallet,,Received
+DN0517,D277,2025-09-15,500,Restricted,Cash,P014,Received
+DN0518,D162,2025-10-25,2000,Unrestricted,Debit Card,,Received
+DN0519,D091,2025-08-25,500,Unrestricted,Online Payment,,Received
+DN0520,D221,2025-09-14,200,Unrestricted,Debit Card,,Received
+DN0521,D292,2025-06-18,1000,Unrestricted,Debit Card,,Received
+DN0522,D081,2025-02-22,500,Unrestricted,Credit Card,,Received
+DN0523,D194,2025-08-25,1000,Unrestricted,Credit Card,,Received
+DN0524,D015,2025-08-08,500,Restricted,Credit Card,P012,Received
+DN0525,D299,2025-10-02,100,Unrestricted,Debit Card,,Received
+DN0526,D177,2025-04-03,10000,Unrestricted,Credit Card,,Received
+DN0527,D126,2025-06-09,200,Unrestricted,Mobile Wallet,,Received
+DN0528,D034,2025-09-09,2000,Restricted,Bank Transfer,P011,Received
+DN0529,D167,2024-11-03,100,Unrestricted,Mobile Wallet,,Received
+DN0530,D216,2025-04-07,300,Unrestricted,Mobile Wallet,,Received
+DN0531,D163,2025-10-10,300,Unrestricted,Credit Card,,Received
+DN0532,D251,2025-04-10,200,Restricted,Debit Card,P011,Received
+DN0533,D174,2025-07-21,200,Unrestricted,Credit Card,,Failed
+DN0534,D104,2024-11-16,500,Restricted,Credit Card,P007,Received
+DN0535,D153,2025-09-07,10000,Unrestricted,Bank Transfer,,Received
+DN0536,D048,2025-07-24,1000,Restricted,Credit Card,P011,Received
+DN0537,D272,2024-05-23,500,Restricted,Cash,P012,Received
+DN0538,D155,2024-10-31,500,Unrestricted,Debit Card,,Received
+DN0539,D161,2025-10-23,200,Unrestricted,Credit Card,,Received
+DN0540,D233,2025-09-01,1000,Restricted,Online Payment,P001,Received
+DN0541,D096,2025-05-07,500,Restricted,Credit Card,P015,Failed
+DN0542,D273,2025-07-24,2000,Unrestricted,Mobile Wallet,,Received
+DN0543,D031,2025-10-21,500,Unrestricted,Debit Card,,Received
+DN0544,D078,2024-07-20,1000,Unrestricted,Debit Card,,Received
+DN0545,D033,2025-10-22,1000,Unrestricted,Credit Card,,Received
+DN0546,D083,2025-08-21,300,Restricted,Bank Transfer,P013,Received
+DN0547,D099,2024-09-30,100,Unrestricted,Debit Card,,Received
+DN0548,D224,2024-09-12,500,Restricted,Bank Transfer,P007,Received
+DN0549,D015,2025-09-15,300,Unrestricted,Online Payment,,Received
+DN0550,D022,2025-04-04,5000,Unrestricted,Cash,,Received
+DN0551,D043,2025-06-08,300,Unrestricted,Cash,,Pending
+DN0552,D209,2025-10-05,2000,Restricted,Online Payment,P013,Received
+DN0553,D121,2025-07-17,200,Restricted,Online Payment,P017,Received
+DN0554,D269,2024-08-01,300,Restricted,Mobile Wallet,P008,Received
+DN0555,D161,2025-09-23,300,Unrestricted,Online Payment,,Received
+DN0556,D217,2025-10-26,200,Restricted,Bank Transfer,P006,Failed
+DN0557,D226,2025-08-24,500,Restricted,Mobile Wallet,P016,Received
+DN0558,D058,2025-09-15,300,Unrestricted,Debit Card,,Received
+DN0559,D143,2025-10-23,2000,Restricted,Debit Card,P012,Received
+DN0560,D158,2025-10-22,100,Restricted,Online Payment,P002,Pending
+DN0561,D123,2025-09-19,300,Unrestricted,Credit Card,,Received
+DN0562,D186,2024-07-03,5000,Restricted,Debit Card,P008,Received
+DN0563,D202,2024-08-12,5000,Unrestricted,Credit Card,,Received
+DN0564,D121,2024-11-04,300,Restricted,Online Payment,P015,Received
+DN0565,D209,2025-02-07,2000,Unrestricted,Cash,,Received
+DN0566,D252,2025-01-01,500,Unrestricted,Credit Card,,Received
+DN0567,D052,2025-07-28,2000,Unrestricted,Mobile Wallet,,Received
+DN0568,D216,2025-07-25,1000,Unrestricted,Debit Card,,Received
+DN0569,D027,2025-09-21,1000,Restricted,Online Payment,P015,Received
+DN0570,D206,2025-09-01,200,Unrestricted,Credit Card,,Received
+DN0571,D057,2024-09-05,200,Restricted,Credit Card,P014,Received
+DN0572,D069,2025-08-29,300,Unrestricted,Credit Card,,Received
+DN0573,D213,2025-10-30,300,Unrestricted,Debit Card,,Failed
+DN0574,D293,2024-04-15,200,Restricted,Cash,P008,Cancelled
+DN0575,D102,2024-02-20,300,Restricted,Debit Card,P002,Received
+DN0576,D134,2025-10-27,200,Unrestricted,Bank Transfer,,Failed
+DN0577,D061,2025-07-06,100,Unrestricted,Debit Card,,Received
+DN0578,D254,2025-07-20,200,Restricted,Credit Card,P007,Received
+DN0579,D254,2024-11-18,300,Unrestricted,Bank Transfer,,Received
+DN0580,D145,2025-02-04,1000,Restricted,Bank Transfer,P014,Received
+DN0581,D075,2025-10-12,100,Unrestricted,Bank Transfer,,Received
+DN0582,D128,2025-09-28,300,Unrestricted,Cash,,Received
+DN0583,D069,2025-08-02,2000,Unrestricted,Online Payment,,Received
+DN0584,D197,2024-05-23,1000,Unrestricted,Cash,,Received
+DN0585,D031,2025-10-11,100,Restricted,Credit Card,P016,Cancelled
+DN0586,D024,2024-05-26,100,Unrestricted,Credit Card,,Cancelled
+DN0587,D190,2025-06-28,200,Restricted,Credit Card,P006,Received
+DN0588,D253,2025-04-28,5000,Unrestricted,Bank Transfer,,Received
+DN0589,D272,2024-12-30,500,Unrestricted,Cash,,Received
+DN0590,D066,2025-09-24,500,Unrestricted,Online Payment,,Received
+DN0591,D221,2025-09-10,300,Unrestricted,Mobile Wallet,,Received
+DN0592,D136,2025-10-23,500,Unrestricted,Bank Transfer,,Received
+DN0593,D252,2024-08-23,1000,Restricted,Cash,P015,Received
+DN0594,D028,2024-11-01,200,Restricted,Credit Card,P016,Received
+DN0595,D240,2025-09-16,500,Unrestricted,Cash,,Received
+DN0596,D288,2025-09-14,500,Unrestricted,Cash,,Received
+DN0597,D076,2025-07-02,200,Restricted,Credit Card,P007,Received
+DN0598,D087,2025-07-05,1000,Unrestricted,Mobile Wallet,,Pending
+DN0599,D300,2024-12-09,200,Restricted,Mobile Wallet,P017,Received
+DN0600,D040,2025-04-26,200,Unrestricted,Online Payment,,Received

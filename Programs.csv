@@ -1,0 +1,18 @@
+﻿Program_ID,Program_Name,Main_Category,Subcategory,Program_Status
+P001,Food Baskets,Relief & Food,Food Assistance,Active
+P002,Daily Meals,Relief & Food,Food Assistance,Active
+P003,Meat Distribution,Relief & Food,Meat Assistance,Active
+P004,Sacrificial Meat,Relief & Food,Meat Assistance,Active
+P005,Home Reconstruction,Reconstruction & Water,Reconstruction,Active
+P006,Roof Maintenance,Reconstruction & Water,Maintenance,Active
+P007,Water Connections,Reconstruction & Water,Water Services,Active
+P008,Desalination Stations,Reconstruction & Water,Water Services,Active
+P009,School Support,Education,Educational Support,Active
+P010,Student Sponsorship,Education,Educational Support,Active
+P011,Quran Education,Education,Religious Education,Active
+P012,Orphan Sponsorship,Continuous Support,Social Support,Active
+P013,Family Support,Continuous Support,Social Support,Active
+P014,Patient Assistance,Continuous Support,Medical Support,Active
+P015,Zakat,Continuous Support,Financial Support,Active
+P016,General Donations,Continuous Support,General Support,Active
+P017,Volunteering & Logistics,Volunteering & Logistics,Operational Support,Active

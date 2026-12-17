@@ -1,0 +1,301 @@
+﻿Expense_ID,Program_ID,Project_ID,Expense_Date,Expense_Type,Expense_Category,Expense_Amount,Approval_Status,Expense_Description
+EX0001,P004,PRJ067,2025-08-15,Program,Food Supplies,46110,Approved,Food Supplies expense for program activities
+EX0002,P011,PRJ032,2025-08-07,Program,Food Supplies,48689,Approved,Food Supplies expense for program activities
+EX0003,P015,PRJ085,2024-09-25,Program,Educational Materials,7181,Approved,Educational Materials expense for program activities
+EX0004,P010,PRJ065,2025-07-30,Program,Food Supplies,45028,Approved,Food Supplies expense for program activities
+EX0005,P014,PRJ071,2024-09-18,Operational,Salaries,12272,Approved,Salaries expense for operational activities
+EX0006,P014,PRJ096,2025-07-01,Operational,Transportation,22683,Rejected,Transportation expense for operational activities
+EX0007,P004,PRJ062,2024-10-16,Program,Food Supplies,16556,Approved,Food Supplies expense for program activities
+EX0008,,,2024-01-10,Administrative,Medical Supplies,20337,Approved,Medical Supplies expense for administrative activities
+EX0009,P011,PRJ059,2025-09-27,Program,Food Supplies,45837,Approved,Food Supplies expense for program activities
+EX0010,P014,PRJ096,2024-08-23,Operational,Transportation,25541,Approved,Transportation expense for operational activities
+EX0011,P015,PRJ019,2025-08-27,Program,Maintenance,8143,Approved,Maintenance expense for program activities
+EX0012,,,2025-10-21,Administrative,Maintenance,33906,Approved,Maintenance expense for administrative activities
+EX0013,P015,PRJ085,2024-12-30,Program,Equipment,31924,Approved,Equipment expense for program activities
+EX0014,P016,PRJ030,2025-09-26,Program,Transportation,25663,Approved,Transportation expense for program activities
+EX0015,P003,PRJ020,2024-11-17,Program,Utilities,7016,Approved,Utilities expense for program activities
+EX0016,P003,PRJ003,2024-03-25,Program,Logistics,26307,Approved,Logistics expense for program activities
+EX0017,P005,PRJ079,2025-09-04,Program,Logistics,32518,Approved,Logistics expense for program activities
+EX0018,,,2025-01-16,Administrative,Equipment,43209,Approved,Equipment expense for administrative activities
+EX0019,,,2024-09-06,Administrative,Medical Supplies,8189,Rejected,Medical Supplies expense for administrative activities
+EX0020,,,2024-07-06,Administrative,Equipment,848,Approved,Equipment expense for administrative activities
+EX0021,P003,PRJ020,2025-03-26,Program,Educational Materials,38188,Approved,Educational Materials expense for program activities
+EX0022,P008,PRJ042,2025-04-19,Program,Food Supplies,49853,Approved,Food Supplies expense for program activities
+EX0023,,,2024-02-09,Administrative,Transportation,24326,Approved,Transportation expense for administrative activities
+EX0024,P005,PRJ097,2025-10-07,Operational,Food Supplies,505,Approved,Food Supplies expense for operational activities
+EX0025,P015,PRJ078,2025-04-11,Program,Salaries,19728,Pending,Salaries expense for program activities
+EX0026,P014,PRJ073,2025-10-17,Program,Maintenance,46054,Approved,Maintenance expense for program activities
+EX0027,P012,PRJ077,2025-09-27,Program,Educational Materials,14252,Approved,Educational Materials expense for program activities
+EX0028,P016,PRJ031,2025-03-24,Program,Salaries,9784,Approved,Salaries expense for program activities
+EX0029,P001,PRJ090,2025-09-26,Program,Medical Supplies,36680,Rejected,Medical Supplies expense for program activities
+EX0030,P008,PRJ092,2025-10-24,Program,Educational Materials,28157,Approved,Educational Materials expense for program activities
+EX0031,,,2024-07-01,Administrative,Construction Materials,43083,Approved,Construction Materials expense for administrative activities
+EX0032,P008,PRJ042,2025-01-31,Operational,Utilities,44836,Approved,Utilities expense for operational activities
+EX0033,P015,PRJ010,2025-08-28,Program,Food Supplies,41759,Approved,Food Supplies expense for program activities
+EX0034,P006,PRJ084,2025-08-03,Program,Medical Supplies,43577,Approved,Medical Supplies expense for program activities
+EX0035,P008,PRJ064,2025-10-12,Program,Logistics,10559,Approved,Logistics expense for program activities
+EX0036,P001,PRJ090,2025-10-29,Program,Utilities,16720,Approved,Utilities expense for program activities
+EX0037,,,2024-12-14,Administrative,Transportation,45325,Approved,Transportation expense for administrative activities
+EX0038,P011,PRJ012,2024-04-25,Program,Transportation,24277,Approved,Transportation expense for program activities
+EX0039,P013,PRJ036,2025-10-18,Operational,Construction Materials,18433,Approved,Construction Materials expense for operational activities
+EX0040,,,2024-12-13,Administrative,Utilities,15063,Rejected,Utilities expense for administrative activities
+EX0041,P015,PRJ019,2025-06-14,Program,Transportation,12016,Approved,Transportation expense for program activities
+EX0042,P014,PRJ073,2025-09-26,Program,Construction Materials,6761,Approved,Construction Materials expense for program activities
+EX0043,P001,PRJ082,2025-07-09,Program,Equipment,18263,Pending,Equipment expense for program activities
+EX0044,P003,PRJ060,2024-07-15,Program,Salaries,12340,Approved,Salaries expense for program activities
+EX0045,P004,PRJ062,2024-11-22,Program,Logistics,31751,Approved,Logistics expense for program activities
+EX0046,P012,PRJ077,2025-03-25,Program,Construction Materials,47241,Approved,Construction Materials expense for program activities
+EX0047,,,2024-11-16,Administrative,Food Supplies,37695,Approved,Food Supplies expense for administrative activities
+EX0048,P001,PRJ094,2024-10-05,Program,Salaries,24758,Pending,Salaries expense for program activities
+EX0049,P008,PRJ064,2025-09-19,Program,Medical Supplies,46819,Approved,Medical Supplies expense for program activities
+EX0050,P016,PRJ070,2025-06-20,Program,Maintenance,33414,Rejected,Maintenance expense for program activities
+EX0051,P007,PRJ037,2024-01-23,Program,Utilities,20500,Approved,Utilities expense for program activities
+EX0052,P002,PRJ063,2025-10-28,Program,Transportation,20995,Pending,Transportation expense for program activities
+EX0053,P010,PRJ039,2024-10-15,Operational,Transportation,6636,Approved,Transportation expense for operational activities
+EX0054,,,2025-09-06,Administrative,Salaries,19233,Approved,Salaries expense for administrative activities
+EX0055,P012,PRJ002,2025-08-03,Program,Maintenance,28286,Approved,Maintenance expense for program activities
+EX0056,P012,PRJ077,2025-09-08,Program,Food Supplies,45400,Approved,Food Supplies expense for program activities
+EX0057,P004,PRJ062,2025-04-28,Operational,Logistics,1410,Approved,Logistics expense for operational activities
+EX0058,P011,PRJ080,2025-03-13,Program,Salaries,49630,Approved,Salaries expense for program activities
+EX0059,P013,PRJ006,2025-09-18,Program,Logistics,40304,Approved,Logistics expense for program activities
+EX0060,P005,PRJ079,2024-07-08,Program,Food Supplies,15250,Approved,Food Supplies expense for program activities
+EX0061,,,2025-05-23,Administrative,Educational Materials,34164,Approved,Educational Materials expense for administrative activities
+EX0062,P011,PRJ059,2025-10-19,Program,Salaries,11672,Approved,Salaries expense for program activities
+EX0063,P006,PRJ099,2025-10-24,Program,Transportation,16868,Approved,Transportation expense for program activities
+EX0064,P004,PRJ072,2025-10-19,Operational,Transportation,19737,Approved,Transportation expense for operational activities
+EX0065,P006,PRJ084,2025-07-03,Program,Salaries,26296,Approved,Salaries expense for program activities
+EX0066,P004,PRJ095,2024-03-29,Program,Construction Materials,34285,Pending,Construction Materials expense for program activities
+EX0067,P008,PRJ092,2025-10-24,Operational,Salaries,32499,Pending,Salaries expense for operational activities
+EX0068,,,2024-06-22,Administrative,Salaries,22031,Approved,Salaries expense for administrative activities
+EX0069,P016,PRJ030,2025-08-24,Program,Transportation,26849,Approved,Transportation expense for program activities
+EX0070,P011,PRJ032,2025-04-12,Program,Transportation,6053,Approved,Transportation expense for program activities
+EX0071,P014,PRJ073,2025-10-18,Program,Food Supplies,952,Approved,Food Supplies expense for program activities
+EX0072,,,2025-08-19,Administrative,Construction Materials,26410,Approved,Construction Materials expense for administrative activities
+EX0073,P016,PRJ030,2025-09-08,Program,Educational Materials,35655,Approved,Educational Materials expense for program activities
+EX0074,P005,PRJ097,2025-09-09,Operational,Transportation,29293,Rejected,Transportation expense for operational activities
+EX0075,,,2025-07-10,Administrative,Educational Materials,880,Approved,Educational Materials expense for administrative activities
+EX0076,P007,PRJ046,2025-06-15,Program,Medical Supplies,3138,Approved,Medical Supplies expense for program activities
+EX0077,,,2024-03-29,Administrative,Utilities,2571,Approved,Utilities expense for administrative activities
+EX0078,,,2024-03-16,Administrative,Medical Supplies,44097,Pending,Medical Supplies expense for administrative activities
+EX0079,P001,PRJ082,2024-12-07,Operational,Transportation,32977,Approved,Transportation expense for operational activities
+EX0080,P004,PRJ062,2024-09-05,Program,Food Supplies,33389,Approved,Food Supplies expense for program activities
+EX0081,P005,PRJ014,2025-03-05,Program,Utilities,1886,Approved,Utilities expense for program activities
+EX0082,,,2024-10-02,Administrative,Educational Materials,45355,Approved,Educational Materials expense for administrative activities
+EX0083,P014,PRJ089,2025-08-16,Program,Educational Materials,48828,Approved,Educational Materials expense for program activities
+EX0084,,,2025-09-13,Administrative,Maintenance,32345,Approved,Maintenance expense for administrative activities
+EX0085,,,2024-08-14,Administrative,Utilities,10493,Approved,Utilities expense for administrative activities
+EX0086,P004,PRJ016,2025-06-21,Program,Food Supplies,17770,Approved,Food Supplies expense for program activities
+EX0087,P010,PRJ065,2025-07-22,Operational,Medical Supplies,13503,Approved,Medical Supplies expense for operational activities
+EX0088,P010,PRJ076,2024-11-18,Program,Transportation,40549,Approved,Transportation expense for program activities
+EX0089,,,2024-02-05,Administrative,Equipment,10246,Approved,Equipment expense for administrative activities
+EX0090,P004,PRJ045,2025-05-31,Program,Food Supplies,13094,Approved,Food Supplies expense for program activities
+EX0091,P011,PRJ032,2025-08-15,Operational,Utilities,6459,Approved,Utilities expense for operational activities
+EX0092,P016,PRJ049,2024-10-23,Operational,Utilities,46385,Approved,Utilities expense for operational activities
+EX0093,P010,PRJ065,2025-08-18,Program,Medical Supplies,31904,Approved,Medical Supplies expense for program activities
+EX0094,,,2024-03-24,Administrative,Utilities,20441,Approved,Utilities expense for administrative activities
+EX0095,,,2024-07-16,Administrative,Educational Materials,23504,Approved,Educational Materials expense for administrative activities
+EX0096,P001,PRJ007,2025-09-12,Program,Medical Supplies,12411,Approved,Medical Supplies expense for program activities
+EX0097,,,2024-06-01,Administrative,Salaries,21578,Approved,Salaries expense for administrative activities
+EX0098,P001,PRJ090,2025-08-15,Program,Maintenance,7103,Approved,Maintenance expense for program activities
+EX0099,P013,PRJ057,2025-05-08,Program,Construction Materials,22407,Pending,Construction Materials expense for program activities
+EX0100,P009,PRJ100,2025-07-14,Program,Transportation,36660,Approved,Transportation expense for program activities
+EX0101,P013,PRJ057,2025-06-14,Program,Food Supplies,49188,Approved,Food Supplies expense for program activities
+EX0102,P010,PRJ039,2025-07-26,Program,Logistics,43114,Approved,Logistics expense for program activities
+EX0103,P005,PRJ014,2025-09-09,Program,Equipment,9051,Approved,Equipment expense for program activities
+EX0104,P006,PRJ088,2025-10-25,Program,Equipment,43383,Approved,Equipment expense for program activities
+EX0105,P003,PRJ013,2024-12-31,Operational,Medical Supplies,5407,Approved,Medical Supplies expense for operational activities
+EX0106,P014,PRJ071,2025-02-12,Operational,Equipment,13738,Approved,Equipment expense for operational activities
+EX0107,P016,PRJ031,2024-12-08,Program,Food Supplies,27907,Approved,Food Supplies expense for program activities
+EX0108,P002,PRJ083,2025-08-26,Program,Construction Materials,23263,Pending,Construction Materials expense for program activities
+EX0109,P015,PRJ019,2025-07-22,Operational,Maintenance,29081,Approved,Maintenance expense for operational activities
+EX0110,,,2024-02-06,Administrative,Utilities,33521,Approved,Utilities expense for administrative activities
+EX0111,P003,PRJ020,2025-10-12,Program,Food Supplies,19482,Approved,Food Supplies expense for program activities
+EX0112,,,2024-04-05,Administrative,Equipment,45969,Approved,Equipment expense for administrative activities
+EX0113,,,2025-08-22,Administrative,Utilities,35395,Approved,Utilities expense for administrative activities
+EX0114,P012,PRJ077,2025-04-30,Operational,Transportation,25675,Approved,Transportation expense for operational activities
+EX0115,P002,PRJ044,2025-10-01,Program,Utilities,14061,Approved,Utilities expense for program activities
+EX0116,,,2025-05-26,Administrative,Food Supplies,39304,Approved,Food Supplies expense for administrative activities
+EX0117,P005,PRJ079,2025-05-01,Program,Logistics,17462,Approved,Logistics expense for program activities
+EX0118,P002,PRJ044,2025-10-05,Program,Medical Supplies,36685,Approved,Medical Supplies expense for program activities
+EX0119,,,2024-04-14,Administrative,Medical Supplies,16111,Approved,Medical Supplies expense for administrative activities
+EX0120,P004,PRJ045,2025-10-08,Program,Food Supplies,9214,Pending,Food Supplies expense for program activities
+EX0121,P009,PRJ040,2024-02-18,Program,Salaries,14260,Approved,Salaries expense for program activities
+EX0122,P009,PRJ093,2025-10-29,Program,Salaries,40159,Approved,Salaries expense for program activities
+EX0123,P001,PRJ082,2024-07-25,Operational,Educational Materials,17804,Approved,Educational Materials expense for operational activities
+EX0124,P016,PRJ047,2025-05-21,Program,Utilities,21775,Pending,Utilities expense for program activities
+EX0125,P013,PRJ036,2025-09-23,Operational,Salaries,48372,Approved,Salaries expense for operational activities
+EX0126,P003,PRJ003,2025-04-25,Operational,Food Supplies,35718,Approved,Food Supplies expense for operational activities
+EX0127,P011,PRJ059,2025-05-26,Program,Equipment,43349,Approved,Equipment expense for program activities
+EX0128,P004,PRJ067,2025-10-04,Program,Equipment,14959,Approved,Equipment expense for program activities
+EX0129,P001,PRJ061,2025-06-12,Program,Medical Supplies,10700,Approved,Medical Supplies expense for program activities
+EX0130,P004,PRJ072,2025-10-27,Program,Utilities,6640,Approved,Utilities expense for program activities
+EX0131,P016,PRJ028,2025-10-25,Program,Maintenance,12877,Approved,Maintenance expense for program activities
+EX0132,P003,PRJ003,2024-06-09,Program,Food Supplies,20826,Approved,Food Supplies expense for program activities
+EX0133,,,2025-07-21,Administrative,Food Supplies,45547,Approved,Food Supplies expense for administrative activities
+EX0134,P010,PRJ065,2025-01-12,Program,Transportation,16572,Approved,Transportation expense for program activities
+EX0135,P005,PRJ079,2024-04-19,Program,Utilities,9497,Approved,Utilities expense for program activities
+EX0136,P011,PRJ059,2025-03-12,Program,Salaries,25665,Approved,Salaries expense for program activities
+EX0137,,,2025-05-25,Administrative,Salaries,42736,Approved,Salaries expense for administrative activities
+EX0138,P014,PRJ011,2025-08-28,Operational,Food Supplies,18041,Approved,Food Supplies expense for operational activities
+EX0139,,,2025-04-15,Administrative,Equipment,1115,Approved,Equipment expense for administrative activities
+EX0140,P013,PRJ054,2025-10-19,Operational,Transportation,46863,Approved,Transportation expense for operational activities
+EX0141,,,2024-09-06,Administrative,Food Supplies,37387,Approved,Food Supplies expense for administrative activities
+EX0142,P004,PRJ072,2025-10-23,Operational,Food Supplies,10626,Approved,Food Supplies expense for operational activities
+EX0143,P009,PRJ093,2025-10-26,Program,Logistics,36126,Approved,Logistics expense for program activities
+EX0144,,,2024-11-21,Administrative,Salaries,19947,Approved,Salaries expense for administrative activities
+EX0145,,,2025-04-18,Administrative,Utilities,15200,Approved,Utilities expense for administrative activities
+EX0146,,,2025-06-21,Administrative,Utilities,23654,Approved,Utilities expense for administrative activities
+EX0147,P009,PRJ100,2025-05-19,Program,Medical Supplies,25714,Pending,Medical Supplies expense for program activities
+EX0148,P004,PRJ016,2025-03-07,Program,Transportation,15214,Approved,Transportation expense for program activities
+EX0149,,,2024-11-05,Administrative,Construction Materials,40850,Approved,Construction Materials expense for administrative activities
+EX0150,P014,PRJ011,2025-05-20,Program,Educational Materials,3340,Pending,Educational Materials expense for program activities
+EX0151,P003,PRJ053,2025-10-04,Program,Food Supplies,39796,Approved,Food Supplies expense for program activities
+EX0152,,,2024-12-17,Administrative,Utilities,44230,Approved,Utilities expense for administrative activities
+EX0153,P013,PRJ055,2025-10-30,Program,Equipment,7310,Approved,Equipment expense for program activities
+EX0154,P009,PRJ043,2025-04-07,Program,Maintenance,47116,Approved,Maintenance expense for program activities
+EX0155,P001,PRJ025,2025-03-01,Program,Salaries,43482,Pending,Salaries expense for program activities
+EX0156,,,2024-11-16,Administrative,Food Supplies,47773,Approved,Food Supplies expense for administrative activities
+EX0157,P004,PRJ016,2025-07-12,Program,Maintenance,38369,Approved,Maintenance expense for program activities
+EX0158,P008,PRJ051,2025-09-04,Program,Construction Materials,8858,Approved,Construction Materials expense for program activities
+EX0159,,,2024-08-20,Administrative,Utilities,32888,Approved,Utilities expense for administrative activities
+EX0160,P001,PRJ094,2025-05-09,Program,Utilities,22353,Approved,Utilities expense for program activities
+EX0161,,,2025-07-06,Administrative,Medical Supplies,36501,Approved,Medical Supplies expense for administrative activities
+EX0162,P011,PRJ080,2025-09-07,Program,Logistics,15580,Approved,Logistics expense for program activities
+EX0163,P005,PRJ079,2025-04-03,Program,Equipment,38371,Approved,Equipment expense for program activities
+EX0164,P010,PRJ039,2025-01-21,Program,Medical Supplies,24204,Approved,Medical Supplies expense for program activities
+EX0165,,,2024-06-05,Administrative,Salaries,31559,Approved,Salaries expense for administrative activities
+EX0166,P013,PRJ055,2024-07-24,Operational,Transportation,24149,Approved,Transportation expense for operational activities
+EX0167,P007,PRJ024,2025-09-02,Operational,Food Supplies,36643,Approved,Food Supplies expense for operational activities
+EX0168,P013,PRJ036,2025-08-20,Operational,Utilities,4161,Approved,Utilities expense for operational activities
+EX0169,P007,PRJ024,2025-08-02,Program,Transportation,25237,Rejected,Transportation expense for program activities
+EX0170,P005,PRJ014,2025-07-26,Program,Utilities,43933,Approved,Utilities expense for program activities
+EX0171,P007,PRJ026,2025-09-15,Program,Maintenance,2478,Approved,Maintenance expense for program activities
+EX0172,,,2025-01-26,Administrative,Food Supplies,5550,Approved,Food Supplies expense for administrative activities
+EX0173,,,2025-02-25,Administrative,Utilities,12455,Approved,Utilities expense for administrative activities
+EX0174,P005,PRJ048,2025-10-06,Program,Food Supplies,31314,Approved,Food Supplies expense for program activities
+EX0175,P004,PRJ095,2025-06-24,Program,Educational Materials,46063,Approved,Educational Materials expense for program activities
+EX0176,,,2024-09-07,Administrative,Transportation,42603,Approved,Transportation expense for administrative activities
+EX0177,,,2025-07-05,Administrative,Food Supplies,1212,Approved,Food Supplies expense for administrative activities
+EX0178,P013,PRJ069,2025-04-26,Program,Utilities,36817,Approved,Utilities expense for program activities
+EX0179,P010,PRJ076,2025-05-28,Program,Construction Materials,20556,Pending,Construction Materials expense for program activities
+EX0180,P002,PRJ044,2025-10-11,Program,Utilities,6525,Pending,Utilities expense for program activities
+EX0181,P004,PRJ062,2025-09-12,Program,Food Supplies,41069,Approved,Food Supplies expense for program activities
+EX0182,,,2025-03-28,Administrative,Utilities,49389,Approved,Utilities expense for administrative activities
+EX0183,P016,PRJ070,2025-07-07,Operational,Equipment,31787,Approved,Equipment expense for operational activities
+EX0184,P014,PRJ027,2025-08-14,Program,Utilities,4082,Approved,Utilities expense for program activities
+EX0185,P005,PRJ014,2025-07-12,Operational,Utilities,7341,Approved,Utilities expense for operational activities
+EX0186,,,2025-08-03,Administrative,Equipment,22485,Approved,Equipment expense for administrative activities
+EX0187,,,2025-10-15,Administrative,Construction Materials,7477,Approved,Construction Materials expense for administrative activities
+EX0188,,,2025-02-18,Administrative,Equipment,20758,Approved,Equipment expense for administrative activities
+EX0189,,,2024-08-10,Administrative,Medical Supplies,2621,Approved,Medical Supplies expense for administrative activities
+EX0190,P006,PRJ084,2025-07-26,Program,Transportation,3440,Rejected,Transportation expense for program activities
+EX0191,P014,PRJ050,2024-08-04,Program,Maintenance,6608,Approved,Maintenance expense for program activities
+EX0192,P007,PRJ046,2025-08-09,Operational,Salaries,26592,Rejected,Salaries expense for operational activities
+EX0193,P012,PRJ056,2024-09-09,Program,Educational Materials,8988,Approved,Educational Materials expense for program activities
+EX0194,P010,PRJ076,2024-09-16,Program,Transportation,7119,Approved,Transportation expense for program activities
+EX0195,P011,PRJ059,2025-03-07,Program,Food Supplies,31757,Approved,Food Supplies expense for program activities
+EX0196,P001,PRJ025,2025-03-04,Program,Salaries,45220,Approved,Salaries expense for program activities
+EX0197,P007,PRJ037,2024-03-04,Program,Transportation,14632,Rejected,Transportation expense for program activities
+EX0198,P007,PRJ026,2025-09-03,Operational,Food Supplies,33374,Approved,Food Supplies expense for operational activities
+EX0199,P013,PRJ054,2025-08-14,Program,Equipment,29826,Approved,Equipment expense for program activities
+EX0200,P008,PRJ092,2025-09-27,Program,Educational Materials,28739,Approved,Educational Materials expense for program activities
+EX0201,,,2025-08-05,Administrative,Utilities,40502,Approved,Utilities expense for administrative activities
+EX0202,P005,PRJ074,2025-03-20,Program,Food Supplies,6883,Approved,Food Supplies expense for program activities
+EX0203,P016,PRJ049,2025-02-13,Operational,Food Supplies,36357,Approved,Food Supplies expense for operational activities
+EX0204,P013,PRJ069,2025-06-18,Operational,Transportation,21059,Approved,Transportation expense for operational activities
+EX0205,,,2024-04-23,Administrative,Construction Materials,18857,Approved,Construction Materials expense for administrative activities
+EX0206,P016,PRJ028,2025-04-08,Program,Educational Materials,47073,Approved,Educational Materials expense for program activities
+EX0207,P008,PRJ042,2025-09-26,Program,Construction Materials,29469,Rejected,Construction Materials expense for program activities
+EX0208,P006,PRJ084,2025-06-06,Program,Food Supplies,32498,Pending,Food Supplies expense for program activities
+EX0209,,,2024-06-07,Administrative,Construction Materials,41111,Approved,Construction Materials expense for administrative activities
+EX0210,P012,PRJ077,2025-07-10,Operational,Food Supplies,41435,Approved,Food Supplies expense for operational activities
+EX0211,P002,PRJ063,2025-09-19,Operational,Educational Materials,33657,Approved,Educational Materials expense for operational activities
+EX0212,P004,PRJ095,2024-11-20,Program,Salaries,4239,Approved,Salaries expense for program activities
+EX0213,P002,PRJ083,2025-10-09,Program,Medical Supplies,1020,Approved,Medical Supplies expense for program activities
+EX0214,,,2024-12-17,Administrative,Transportation,10868,Approved,Transportation expense for administrative activities
+EX0215,P016,PRJ070,2024-07-08,Program,Transportation,44353,Approved,Transportation expense for program activities
+EX0216,,,2025-04-23,Administrative,Maintenance,35569,Approved,Maintenance expense for administrative activities
+EX0217,P016,PRJ030,2025-02-27,Operational,Maintenance,48457,Approved,Maintenance expense for operational activities
+EX0218,,,2025-07-30,Administrative,Utilities,13572,Approved,Utilities expense for administrative activities
+EX0219,P001,PRJ090,2025-10-26,Program,Transportation,32369,Approved,Transportation expense for program activities
+EX0220,P013,PRJ069,2025-08-11,Program,Maintenance,3008,Approved,Maintenance expense for program activities
+EX0221,P010,PRJ034,2024-07-23,Program,Maintenance,21483,Approved,Maintenance expense for program activities
+EX0222,P005,PRJ008,2025-09-17,Program,Equipment,24190,Approved,Equipment expense for program activities
+EX0223,P010,PRJ034,2025-09-21,Program,Maintenance,2003,Approved,Maintenance expense for program activities
+EX0224,P001,PRJ094,2025-04-19,Operational,Utilities,12041,Approved,Utilities expense for operational activities
+EX0225,,,2025-06-22,Administrative,Transportation,5854,Approved,Transportation expense for administrative activities
+EX0226,P005,PRJ079,2025-06-29,Program,Maintenance,14531,Pending,Maintenance expense for program activities
+EX0227,P001,PRJ007,2025-05-26,Program,Construction Materials,6558,Approved,Construction Materials expense for program activities
+EX0228,P005,PRJ048,2025-08-07,Operational,Utilities,11282,Approved,Utilities expense for operational activities
+EX0229,,,2024-10-28,Administrative,Utilities,35594,Approved,Utilities expense for administrative activities
+EX0230,P008,PRJ066,2025-09-18,Program,Food Supplies,23745,Rejected,Food Supplies expense for program activities
+EX0231,P012,PRJ002,2025-10-14,Operational,Equipment,37259,Approved,Equipment expense for operational activities
+EX0232,P015,PRJ098,2025-10-04,Program,Equipment,38411,Approved,Equipment expense for program activities
+EX0233,P014,PRJ050,2025-03-25,Program,Educational Materials,1429,Approved,Educational Materials expense for program activities
+EX0234,,,2025-03-04,Administrative,Maintenance,33231,Pending,Maintenance expense for administrative activities
+EX0235,P006,PRJ099,2025-10-19,Operational,Transportation,27132,Approved,Transportation expense for operational activities
+EX0236,P003,PRJ020,2024-07-22,Program,Salaries,42069,Rejected,Salaries expense for program activities
+EX0237,P010,PRJ034,2025-08-20,Program,Equipment,49370,Approved,Equipment expense for program activities
+EX0238,P014,PRJ027,2025-04-07,Operational,Utilities,39883,Approved,Utilities expense for operational activities
+EX0239,P016,PRJ031,2025-01-14,Program,Educational Materials,45040,Approved,Educational Materials expense for program activities
+EX0240,P013,PRJ057,2025-09-11,Program,Salaries,1561,Approved,Salaries expense for program activities
+EX0241,P015,PRJ019,2025-05-10,Program,Construction Materials,46330,Approved,Construction Materials expense for program activities
+EX0242,P012,PRJ056,2025-10-24,Program,Maintenance,23582,Approved,Maintenance expense for program activities
+EX0243,P003,PRJ053,2025-10-11,Operational,Utilities,7930,Approved,Utilities expense for operational activities
+EX0244,P016,PRJ028,2025-10-29,Operational,Maintenance,36725,Approved,Maintenance expense for operational activities
+EX0245,P007,PRJ046,2025-08-27,Program,Logistics,43727,Approved,Logistics expense for program activities
+EX0246,P008,PRJ092,2025-10-20,Program,Utilities,7002,Approved,Utilities expense for program activities
+EX0247,P003,PRJ003,2025-05-09,Operational,Transportation,40887,Approved,Transportation expense for operational activities
+EX0248,P008,PRJ092,2025-09-24,Operational,Transportation,36199,Approved,Transportation expense for operational activities
+EX0249,,,2025-08-25,Administrative,Maintenance,2638,Approved,Maintenance expense for administrative activities
+EX0250,P013,PRJ069,2025-05-27,Program,Utilities,36648,Approved,Utilities expense for program activities
+EX0251,P015,PRJ019,2025-06-06,Program,Medical Supplies,23477,Pending,Medical Supplies expense for program activities
+EX0252,P004,PRJ095,2025-01-29,Operational,Maintenance,46626,Approved,Maintenance expense for operational activities
+EX0253,P012,PRJ058,2025-02-16,Program,Utilities,15175,Approved,Utilities expense for program activities
+EX0254,P009,PRJ043,2025-03-15,Program,Construction Materials,20645,Pending,Construction Materials expense for program activities
+EX0255,P011,PRJ001,2024-12-24,Operational,Utilities,27668,Approved,Utilities expense for operational activities
+EX0256,,,2024-05-14,Administrative,Salaries,25037,Approved,Salaries expense for administrative activities
+EX0257,P014,PRJ089,2025-05-15,Operational,Logistics,21305,Approved,Logistics expense for operational activities
+EX0258,P010,PRJ039,2024-11-06,Program,Equipment,36920,Rejected,Equipment expense for program activities
+EX0259,P001,PRJ061,2025-08-29,Operational,Medical Supplies,3880,Approved,Medical Supplies expense for operational activities
+EX0260,P001,PRJ094,2024-10-09,Operational,Equipment,26086,Approved,Equipment expense for operational activities
+EX0261,P014,PRJ050,2025-06-23,Operational,Food Supplies,34400,Approved,Food Supplies expense for operational activities
+EX0262,,,2024-08-04,Administrative,Medical Supplies,8779,Approved,Medical Supplies expense for administrative activities
+EX0263,P009,PRJ093,2025-10-30,Program,Equipment,17554,Approved,Equipment expense for program activities
+EX0264,P016,PRJ033,2024-12-10,Operational,Food Supplies,6611,Pending,Food Supplies expense for operational activities
+EX0265,,,2024-04-11,Administrative,Utilities,39381,Approved,Utilities expense for administrative activities
+EX0266,,,2024-05-04,Administrative,Equipment,5662,Approved,Equipment expense for administrative activities
+EX0267,P003,PRJ020,2025-10-08,Program,Salaries,30234,Approved,Salaries expense for program activities
+EX0268,P014,PRJ096,2024-11-08,Program,Educational Materials,15032,Approved,Educational Materials expense for program activities
+EX0269,P011,PRJ059,2024-05-20,Program,Logistics,17570,Approved,Logistics expense for program activities
+EX0270,P007,PRJ024,2025-09-10,Program,Construction Materials,41619,Approved,Construction Materials expense for program activities
+EX0271,,,2024-12-28,Administrative,Equipment,7770,Pending,Equipment expense for administrative activities
+EX0272,P007,PRJ024,2025-08-07,Program,Equipment,19011,Approved,Equipment expense for program activities
+EX0273,P005,PRJ074,2025-02-01,Program,Food Supplies,24184,Approved,Food Supplies expense for program activities
+EX0274,P014,PRJ073,2025-09-28,Operational,Medical Supplies,1938,Approved,Medical Supplies expense for operational activities
+EX0275,P015,PRJ010,2025-07-06,Program,Maintenance,14281,Rejected,Maintenance expense for program activities
+EX0276,P001,PRJ094,2024-10-17,Program,Utilities,30048,Pending,Utilities expense for program activities
+EX0277,P016,PRJ028,2025-07-09,Operational,Food Supplies,43731,Approved,Food Supplies expense for operational activities
+EX0278,P015,PRJ019,2025-08-21,Program,Equipment,22966,Pending,Equipment expense for program activities
+EX0279,P014,PRJ089,2025-06-29,Operational,Maintenance,36314,Rejected,Maintenance expense for operational activities
+EX0280,,,2025-03-03,Administrative,Logistics,8468,Approved,Logistics expense for administrative activities
+EX0281,,,2024-10-05,Administrative,Salaries,34447,Approved,Salaries expense for administrative activities
+EX0282,P013,PRJ057,2025-04-20,Program,Food Supplies,8022,Approved,Food Supplies expense for program activities
+EX0283,P013,PRJ036,2025-08-09,Operational,Salaries,5968,Approved,Salaries expense for operational activities
+EX0284,P004,PRJ072,2025-10-23,Program,Food Supplies,13557,Approved,Food Supplies expense for program activities
+EX0285,P014,PRJ096,2024-10-11,Operational,Educational Materials,19788,Approved,Educational Materials expense for operational activities
+EX0286,P004,PRJ062,2025-01-24,Program,Maintenance,13152,Approved,Maintenance expense for program activities
+EX0287,P004,PRJ045,2025-10-17,Program,Medical Supplies,26244,Approved,Medical Supplies expense for program activities
+EX0288,,,2024-02-22,Administrative,Equipment,13989,Approved,Equipment expense for administrative activities
+EX0289,P002,PRJ068,2025-09-28,Operational,Maintenance,28270,Approved,Maintenance expense for operational activities
+EX0290,P008,PRJ092,2025-09-22,Program,Construction Materials,7548,Approved,Construction Materials expense for program activities
+EX0291,P012,PRJ056,2025-05-08,Program,Utilities,25007,Approved,Utilities expense for program activities
+EX0292,P002,PRJ005,2025-08-08,Operational,Transportation,34012,Approved,Transportation expense for operational activities
+EX0293,P004,PRJ095,2025-04-08,Program,Utilities,35266,Approved,Utilities expense for program activities
+EX0294,P008,PRJ051,2025-07-24,Program,Salaries,28640,Approved,Salaries expense for program activities
+EX0295,P010,PRJ034,2024-04-01,Program,Educational Materials,43554,Approved,Educational Materials expense for program activities
+EX0296,P015,PRJ019,2025-06-27,Program,Food Supplies,1131,Approved,Food Supplies expense for program activities
+EX0297,P010,PRJ034,2024-07-10,Program,Salaries,30998,Approved,Salaries expense for program activities
+EX0298,P002,PRJ083,2024-06-29,Program,Educational Materials,4840,Pending,Educational Materials expense for program activities
+EX0299,P010,PRJ034,2025-06-19,Program,Equipment,7244,Approved,Equipment expense for program activities
+EX0300,P015,PRJ098,2025-01-02,Program,Equipment,5403,Pending,Equipment expense for program activities

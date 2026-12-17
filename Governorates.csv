@@ -1,0 +1,21 @@
+﻿Governorate_ID,Governorate_Name,Region
+G001,Cairo,Greater Cairo
+G002,Giza,Greater Cairo
+G003,Qalyubia,Greater Cairo
+G004,Alexandria,Lower Egypt
+G005,Beheira,Lower Egypt
+G006,Kafr El Sheikh,Lower Egypt
+G007,Gharbia,Lower Egypt
+G008,Monufia,Lower Egypt
+G009,Dakahlia,Lower Egypt
+G010,Damietta,Lower Egypt
+G011,Sharqia,Lower Egypt
+G012,Port Said,Canal & Sinai
+G013,Ismailia,Canal & Sinai
+G014,Suez,Canal & Sinai
+G015,North Sinai,Canal & Sinai
+G016,South Sinai,Canal & Sinai
+G017,Fayoum,Upper Egypt
+G018,Beni Suef,Upper Egypt
+G019,Minya,Upper Egypt
+G020,Assiut,Upper Egypt
